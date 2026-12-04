@@ -29,11 +29,12 @@ COMP_NAMES = [
 
 DPA = ctypes.POINTER(ctypes.c_double)
 _fn_compute = None
+_ok_flag    = None
 
 
 def load_library():
     """Load and initialise libwmap9.so once (exact setup from Notebook 04)."""
-    global _fn_compute
+    global _fn_compute, _ok_flag
     if _fn_compute is not None:
         return
     lib = ctypes.CDLL(SO_PATH)
@@ -48,6 +49,7 @@ def load_library():
     fn_init()
     os.chdir(orig_dir)
     _fn_compute = fn_compute
+    _ok_flag = ctypes.c_int.in_dll(lib, '__wmap_util_MOD_wmap_likelihood_ok')
 
 
 def wmap_like(cltt, clte, clee, clbb):
@@ -64,7 +66,10 @@ def wmap_like(cltt, clte, clee, clbb):
         a(clee).ctypes.data_as(DPA), a(clbb).ctypes.data_as(DPA),
         lk.ctypes.data_as(DPA)
     )
+    if not _ok_flag.value:             # NEW: Fortran rejected the input spectra
+        return np.inf, 2.0 * lk
     return 2.0 * lk.sum(), 2.0 * lk
+    
 
 
 class WMAP9(Likelihood):

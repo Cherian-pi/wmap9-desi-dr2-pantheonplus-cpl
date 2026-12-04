@@ -1,0 +1,2 @@
+#        weight    minuslogpost           ombh2           omch2              H0              ns            logA             tau              As          omegam           rdrag       chi2__BAO   minuslogprior minuslogprior__0            chi2     chi2__wmap9 chi2__bao.desi_dr2.desi_bao_all
+              1       3776.1025     0.022512468      0.11566494       68.703171      0.97067172       3.0939816     0.085731012   2.2064757e-09      0.29410716       148.10059       10.434057      -8.0880116       -8.0880116        7568.381       7557.9469                       10.434057

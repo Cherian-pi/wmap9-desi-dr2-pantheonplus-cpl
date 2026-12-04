@@ -1,0 +1,48 @@
+theory:
+  camb:
+    extra_args:
+      num_massive_neutrinos: 1
+likelihood:
+  bao.desi_dr2.desi_bao_all: null
+params:
+  ombh2:
+    prior:
+      dist: norm
+      loc: 0.02218
+      scale: 0.00055
+    ref: 0.02218
+    proposal: 0.0003
+    latex: \Omega_b h^2
+  omch2:
+    prior:
+      min: 0.01
+      max: 0.4
+    ref:
+      dist: norm
+      loc: 0.12
+      scale: 0.01
+    proposal: 0.005
+    latex: \Omega_c h^2
+  H0:
+    prior:
+      min: 50
+      max: 90
+    ref:
+      dist: norm
+      loc: 68
+      scale: 1
+    proposal: 1.0
+    latex: H_0
+  mnu: 0.06
+  omk: 0.0
+  omegam:
+    latex: \Omega_m
+  rdrag:
+    latex: r_d
+sampler:
+  mcmc:
+    Rminus1_stop: 0.01
+    Rminus1_cl_stop: 0.2
+    max_tries: 10000
+packages_path: /Users/cherianpi/Desktop/Cosmology/data/cobaya_packages
+output: desi_dr2_only_lcdm

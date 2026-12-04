@@ -1,0 +1,21 @@
+ -log(Like) = 3776.1024685809934
+  chi-sq    = 7552.204937161987
+
+    1  2.251246798e-02   ombh2                             \Omega_b h^2
+    2  1.156649428e-01   omch2                             \Omega_c h^2
+    3  6.870317118e+01   H0                                H_0
+    4  9.706717153e-01   ns                                n_s
+    5  3.093981638e+00   logA                              \ln(10^{10}A_s)
+    6  8.573101196e-02   tau                               \tau
+
+    7  -1.0              w                                 w
+    8  0.0               wa                                wa
+   10  0.06              mnu                               mnu
+   11  0.0               omk                               omk
+
+    9  2.206475719e-09   As                                A_s
+   12  2.941071600e-01   omegam                            \Omega_m
+   13  1.481005869e+02   rdrag                             r_d
+   14  1.043405739e+01   chi2__BAO                         \chi^2_\mathrm{BAO}
+   15  7.557946903e+03   chi2__wmap9                       \chi^2_{\rm wmap9}
+   16  1.043405739e+01   chi2__bao.desi_dr2.desi_bao_all   \chi^2_{\rm bao.desi\ dr2.desi\ bao\ all}
