@@ -2,7 +2,7 @@
 
 Constraints on evolving dark energy, w(a) = w₀ + wₐ(1 − a), from the full WMAP9 likelihood combined with DESI DR2 BAO and Pantheon+ supernovae, sampled with Cobaya.
 
-This extends my earlier ΛCDM analysis, [wmap9-desi-joint](https://github.com/Cherian-pi/wmap9-desi-joint) (WMAP9 + DESI DR1), to the $\Omega_0$$\Omega_a$ (CPL) model.
+This extends my earlier ΛCDM analysis, [wmap9-desi-joint](https://github.com/Cherian-pi/wmap9-desi-joint) (WMAP9 + DESI DR1), to the $\Omega_0$ $\Omega_a$ (CPL) model.
 
 ## Data and likelihoods
 
@@ -26,7 +26,7 @@ Metropolis–Hastings MCMC, converged at R − 1 = 0.0096 (means) and 0.063 (95%
 | $\Omega_c h^2$ | 0.1153 ± 0.0024 |
 | $H_0$ [km/s/Mpc] | 67.33 ± 0.70 |
 | $n_s$ | 0.972 ± 0.010 |
-| $ln(10^{10} A_s) | 3.096 ± 0.029 |
+| $ln(10^{10} A_s)$ | 3.096 ± 0.029 |
 | $\tau$ | 0.087 (+0.012 / −0.014) |
 | $\omega_0$ | −0.886 ± 0.059 |
 | $\omega_a$ | −0.25 (+0.28 / −0.24) |
@@ -41,7 +41,7 @@ Best-fit $\chi^2$:
 | $\Lambda CDM$ | 7558.09 | 10.56 | 1406.80 | 8975.45 |
 | $\Omega_0$$\Omega_a$ CDM | 7558.23 | 8.69 | 1402.61 | 8969.52 |
 
-$\Delta chi^2$ = 5.93 for two extra parameters, a 1.95σ preference for $\Omega_0$$\Omega_a$ CDM. ΛCDM lies $2.0\sigma$ from the posterior mean in the w₀–wₐ plane.
+$\Delta chi^2$ = 5.93 for two extra parameters, a 1.95σ preference for $\Omega_0$ $\Omega_a$ CDM. ΛCDM lies $2.0\sigma$ from the posterior mean in the w₀–wₐ plane.
 
 ## Repository layout
 
