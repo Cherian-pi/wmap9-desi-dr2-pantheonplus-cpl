@@ -1,6 +1,6 @@
 # WMAP9 + DESI DR2 + Pantheon+ : w₀wₐCDM
 
-Constraints on evolving dark energy, w(a) = w₀ + wₐ(1 − a), from the full WMAP9 likelihood combined with DESI DR2 BAO and Pantheon+ supernovae, sampled with Cobaya.
+Constraints on evolving dark energy, $\Omega(a) = \Omega(0) + \Omega(a)(1 − a)$, from the full WMAP9 likelihood combined with DESI DR2 BAO and Pantheon+ supernovae, sampled with Cobaya.
 
 This extends my earlier ΛCDM analysis, [wmap9-desi-joint](https://github.com/Cherian-pi/wmap9-desi-joint) (WMAP9 + DESI DR1), to the $\Omega_0$ $\Omega_a$ (CPL) model.
 
@@ -41,7 +41,7 @@ Best-fit $\chi^2$:
 | $\Lambda CDM$ | 7558.09 | 10.56 | 1406.80 | 8975.45 |
 | $\Omega_0$ $\Omega_a$ CDM | 7558.23 | 8.69 | 1402.61 | 8969.52 |
 
-$\Delta \chi^2$ = 5.93 for two extra parameters, a 1.95σ preference for $\Omega_0$ $\Omega_a$ CDM. ΛCDM lies $2.0\sigma$ from the posterior mean in the w₀–wₐ plane.
+$\Delta \chi^2$ = 5.93 for two extra parameters, a $1.95\sigma$ preference for $\Omega_0$ $\Omega_a$ CDM. ΛCDM lies $2.0\sigma$ from the posterior mean in the $\Omega_0$ $\Omega_a$ plane.
 
 ## Repository layout
 
