@@ -41,7 +41,7 @@ Best-fit $\chi^2$:
 | $\Lambda CDM$ | 7558.09 | 10.56 | 1406.80 | 8975.45 |
 | $\Omega_0$ $\Omega_a$ CDM | 7558.23 | 8.69 | 1402.61 | 8969.52 |
 
-$\Delta chi^2$ = 5.93 for two extra parameters, a 1.95σ preference for $\Omega_0$ $\Omega_a$ CDM. ΛCDM lies $2.0\sigma$ from the posterior mean in the w₀–wₐ plane.
+$\Delta \chi^2$ = 5.93 for two extra parameters, a 1.95σ preference for $\Omega_0$ $\Omega_a$ CDM. ΛCDM lies $2.0\sigma$ from the posterior mean in the w₀–wₐ plane.
 
 ## Repository layout
 
